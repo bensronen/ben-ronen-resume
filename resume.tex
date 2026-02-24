@@ -1,0 +1,145 @@
+% !TEX program = xelatex
+\documentclass[letterpaper,10pt]{article}
+\usepackage[margin=0.45in]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+% --- Fonts (toggle by commenting/uncommenting a block) ---
+% Times-like (no uploads needed):
+\setmainfont{TeX Gyre Termes}
+\setsansfont{TeX Gyre Termes}
+%
+% Satoshi (requires the Satoshi_Complete folder in the project):
+% \setmainfont[
+%  Path = Satoshi_Complete/Fonts/OTF/,
+%  UprightFont = *-Regular,
+%  ItalicFont = *-Italic,
+%  BoldFont = *-Bold,
+%  BoldItalicFont = *-BoldItalic
+% ]{Satoshi}
+% \setsansfont[
+%  Path = Satoshi_Complete/Fonts/OTF/,
+%  UprightFont = *-Regular,
+%  ItalicFont = *-Italic,
+%  BoldFont = *-Bold,
+%  BoldItalicFont = *-BoldItalic
+% ]{Satoshi}
+\usepackage{graphicx}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{array}
+\usepackage{xurl}
+\usepackage{xurl}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\renewcommand{\labelitemi}{\small$\bullet$}
+\setlist[itemize]{leftmargin=*,itemsep=1pt,topsep=1pt,parsep=0pt,partopsep=0pt}
+\renewcommand{\baselinestretch}{1.0}
+
+\titleformat{\section}{\large\bfseries\uppercase}{ }{0pt}{}
+\titlespacing{\section}{0pt}{4pt}{0pt}
+
+\newcommand{\sectionline}{\vspace{1pt}\hrule\vspace{4pt}}
+
+\newcommand{\resumeSubheading}[4]{%
+  \vspace{2pt}%
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} p{0.76\textwidth} >{\raggedleft\arraybackslash}p{0.24\textwidth}}
+    \textbf{#1} & \textbf{#2} \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}%
+}
+
+\newcommand{\resumeItem}[1]{\item #1}%
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{2pt}}
+
+\begin{document}
+\pagenumbering{gobble}
+\begin{center}
+  {\huge \textbf{Ben Ronen}}\\[2pt]
+  {New York, NY \textbar\ (917) 328-4765 \textbar\ \href{mailto:benronen100@gmail.com}{benronen100@gmail.com} \textbar\ \href{https://linkedin.com/in/bensronen/}{linkedin.com/in/bensronen/} \textbar\ \href{https://benronen.me}{benronen.me}}\\[-1pt]
+\end{center}
+
+\section*{PROFESSIONAL EXPERIENCE}
+\sectionline
+\resumeSubheading
+  {Vise --- Unicorn developing agentic asset management platform for financial advisors}{New York, NY}
+  {Operations Engineering Intern}{June -- August 2025 }
+\resumeItemListStart
+  \resumeItem{Saved 10 weeks/year of manual work by automating core QBR workflow in Google Apps Script and building a Snowflake-to-slide deck data pipeline}
+  \resumeItem{Created AI-enabled tool to report daily individual and firm progress from Airtable, boosting accountability and communication firmwide}
+  \resumeItem{Combined Snowflake, custodian (Schwab, Fidelity, Altruist), and platform data to reconcile AUM discrepancies and enable snapshot billing metrics}
+  \resumeItem{Built inbound lead pipeline unifying web + form submissions (\textasciitilde{}15 leads/week) into a central database; auto-routed leads to optimal SDR}
+\end{itemize}\vspace{-8pt}
+\resumeSubheading
+  {}{}
+  {Go-To-Market Intern}{July -- October 2024}
+\resumeItemListStart
+  \resumeItem{Produced 50+ strategic briefing docs analyzing firm models and market positioning to inform partner strategy, including NewEdge Wealth (\$70B AUM) \textemdash{} now a Vise partner}
+  \resumeItem{Mapped and identified key firms, conference attendees, and journalists to support partnerships and press strategy}
+\resumeItemListEnd
+
+\resumeSubheading
+  {Deepchecks --- Emerging leader in ML / LLM continuous validation and testing}{Tel Aviv, Israel \& Remote}
+  {Sales \& Business Development Representative / Digital Community Manager Internship}{June -- August 2023}
+\resumeItemListStart
+  \resumeItem{Built global builder community to 3000 members, engaging AI leaders with Deepchecks solutions and surfacing emerging use cases, generating 20+ founder conversations for CEO}
+  \resumeItem{Led development of LLM response evaluation tool, grading 250+ prompts to stress-test model outputs and presenting findings to peers}
+\resumeItemListEnd
+
+\resumeSubheading
+  {Coffeebar Menlo Park --- High-volume café focused on premium coffee experiences}{Menlo Park, CA}
+  {Back of House Lead}{August -- December 2022}
+\resumeItemListStart
+  \resumeItem{Promoted in 2 months to oversee all food preparation, train hires, and manage deliveries, served 700+ customers/day}
+\resumeItemListEnd
+
+\resumeSubheading
+  {Hire Space --- UK's largest platform connecting event organizers with venues}{London, England}
+  {Sales Development Intern}{June -- August 2022}
+\resumeItemListStart
+  \resumeItem{Reactivated 50+ venues lost during COVID-19 through cold-calling, restoring partnerships with hotels, restaurants, and clubs} 
+\resumeItemListEnd
+
+\section*{EDUCATION}
+\sectionline
+\resumeSubheading
+  {New York University, College of Arts and Sciences}{New York, NY}
+  {B.A. in Computer Science, B.A. in Philosophy}{2023 -- 2026}
+\resumeItemListStart
+  \resumeItem{Cumulative GPA: 3.73/4.0; Dean's List (all semesters)}
+  \resumeItem{Extracurriculars: TAMID Group (President - Fall '24), AEPi Fraternity (Member), Chess Club (Member), Intramural Volleyball}
+  \resumeItem{Study Abroad: NYU Paris, Spring 2025: French Language and Culture, Artificial Intelligence, Linear Algebra}
+\resumeItemListEnd
+
+\resumeSubheading
+  {Boston University, College of Arts and Sciences}{Boston, MA}
+  {\raggedright Undeclared (Relevant courses: Statistics, Physics, Existentialism, International Relations, Economics)}{2021 -- 2022}
+\resumeItemListStart
+  \resumeItem{Dean's List (Spring semester), TAMID Group (Project Manager), Intramural Volleyball}
+\resumeItemListEnd
+
+\section*{LEADERSHIP EXPERIENCE}
+\sectionline
+\resumeSubheading
+  {TAMID Group at NYU --- 80-person club consulting for Israeli startups and pitching stocks}{New York, NY}
+  {President}{May -- December 2024}
+\resumeItemListStart
+  \resumeItem{Led organizational strategy and execution, aligning board operations with national TAMID leadership}
+  \resumeItem{Revamped recruitment pipeline, reviewing 100+ applications and interviewing 40+ to select 26 high-performing members}
+  \resumeItem{Instituted committee structure and mentorship programs to increase engagement and operational accountability}
+  \resumeItem{Restructured executive board governance, streamlining roles to increase transparency and operational efficiency.}
+\resumeItemListEnd
+
+\section*{SKILLS \& INTERESTS}
+\sectionline
+\resumeItemListStart
+  \resumeItem{Proficient in Python, Java, C, Assembly, SQL, Snowflake, Google Apps Script, Hubspot, LinkedIn Sales Navigator}
+  \resumeItem{Languages: English and Hebrew (fluent), Spanish (well-versed) and French (beginner)}
+  \resumeItem{Passionate about Formula 1 and the physics of cars, as well as traveling, ranking restaurants on Beli, architecture, and design}
+  \resumeItem{Fascinated by artificial intelligence consciousness and morality}
+\resumeItemListEnd
+
+\end{document}
